@@ -51,3 +51,7 @@ La sexta práctica del curso de **React** con **Codo a Codo**.
 - Muchas gracias 🤓.
 
 ---
+
+Seguime en : [LinkedIn - maria-eugenia-costa](https://www.linkedin.com/in/maria-eugenia-costa/)
+
+---
